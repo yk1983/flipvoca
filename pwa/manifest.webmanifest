@@ -1,0 +1,15 @@
+{
+  "name": "플립보카 FlipVoca",
+  "short_name": "플립보카",
+  "lang": "ko",
+  "description": "인터넷 없이도 쓰는 나만의 플래시카드 단어장",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#f5f6fa",
+  "theme_color": "#f5f6fa",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
